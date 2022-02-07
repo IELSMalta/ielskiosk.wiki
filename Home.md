@@ -6,5 +6,5 @@ Welcome to the ielskiosk wiki!
 4) sudo apt install git 
 5) git clone https://github.com/IELSMalta/ielskiosk.git
 6) cd ./ielskiosk
-7) to install from terminal  "sudo ./kioskinstall.sh"
+7) make kioskinstall.sh executable and  install from terminal  "sudo ./kioskinstall.sh"
 8) to set the system"sudo sh ./kioskconfig.sh" from /etc/ielskiosk folder
