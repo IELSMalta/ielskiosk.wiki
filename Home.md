@@ -1,10 +1,10 @@
 Welcome to the ielskiosk wiki!
 
-Install ubuntu 
-create a user called vdi, login and setup autologon
-open terminal and...
-sudo apt install git 
-git clone https://github.com/IELSMalta/ielskiosk.git
-cd ./ielskiosk
-to install from terminal  "sudo ./kioskinstall.sh"
-to set the system"sudo sh kioskconfig.sh"
+1 Install ubuntu 
+2 create a user called vdi, login and setup autologon
+3 open terminal and...
+4 sudo apt install git 
+5 git clone https://github.com/IELSMalta/ielskiosk.git
+6 cd ./ielskiosk
+7 to install from terminal  "sudo ./kioskinstall.sh"
+8 to set the system"sudo sh kioskconfig.sh"
